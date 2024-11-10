@@ -1,14 +1,5 @@
 Welcome to the Veebik wiki!
 
-
-![Project Logo](URL_изображения)
-
-1. [What Is Project?](#what-is-project)
-2. [What Is Project For?](#what-is-project-for)
-3. [Problem Project Solves](#problem-project-solves)
-4. [Design Principles](#design-principles)
-5. [How Project Works](#how-project-works)
-
-## What Is Project?
-
-psopkogfgiodfjgdjgjjg
+* Projekti nimi on Veebik, kasulike allikate kogum.
+* See on abistav veebileht informaatika tudengitele ning  kõigile, kes on huvitatud programmeerimisest ja disainist.
+* Kuna kõik vajalikud allikad programmeerimiseks ning disainiks on erinevates asukohtades internetist, siis antud veebilehel on kõik kasulikud allikad kokku kogutud ning ühte kohta paigutatud.
