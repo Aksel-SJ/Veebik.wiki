@@ -8,3 +8,7 @@ Welcome to the Veebik wiki!
 3. [Problem Project Solves](#problem-project-solves)
 4. [Design Principles](#design-principles)
 5. [How Project Works](#how-project-works)
+
+## What Is Project?
+
+psopkogfgiodfjgdjgjjg
