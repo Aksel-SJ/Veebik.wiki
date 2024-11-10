@@ -1,4 +1,4 @@
-Welcome to the Veebik wiki!
+Tere tulemast Veebik wiki!
 
 * Projekti nimi on Veebik, kasulike allikate kogum.
 * See on abistav veebileht informaatika tudengitele ning  kõigile, kes on huvitatud programmeerimisest ja disainist.
