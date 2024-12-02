@@ -19,6 +19,7 @@ git clone https://github.com/kasutaja/projektinimi.git
 cd projektinimi
 # Paigalda vajalikud sõltuvused
 npm install
+
 ## Projekti struktuur
 - **/public/** – Staatilised failid nagu pildid ja ikoonid.
 - **/src/** – Põhikood (sh komponendid ja stiilifailid). 
