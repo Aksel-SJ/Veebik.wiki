@@ -1,4 +1,26 @@
-# Veebilehe projekti Wiki
+# Veebilehe projekti wiki
+
+## Ülevaade
+
+- **Eesmärk**: Projekti eesmärk oli luua veebisait, mis võimaldab kiiret juurdepääsu abistavatele õppematerjalidele informaatika tudengitele ning ka teistele huvilistele, pakkudes hõlpsat juurdepääsu vajalikele materjalidele ja visuaalsele sisule.  
+- **Kirjeldus**: Meie veebileht on kasulike allikate ja materjalide kogum IT valdkonnas tegelevate inimestele (eelkõige algajatele). Veebileht hõlmab näiteks selliseid teemasid nagu graafika, tehisintellekt, matemaatika, kursused, artiklid ning dokumentatsioonid.  
+- **Link veebisaidile**: _(Lisa siia link, kui sait on avalik.)_  
+- **Visuaalne ülevaade**: Kolme lehe kujutised paigutatakse ühele reale, et anda kiire ülevaade saidi sisust ja ülesehitusest.
+
+---
+
+## Paigaldamine ja projekti arhitektuur
+
+### Koodi paigaldamine arvutisse
+Koodi paigaldamiseks järgige alltoodud juhiseid:
+```bash
+# Klooni repositoorium
+git clone https://github.com/kasutaja/projektinimi.git
+# Liigu projekti kausta
+cd projektinimi
+# Paigalda vajalikud sõltuvused (nt npm või pip)
+npm install
+
 
 ## Projekti struktuur
 Projekti failistruktuur ja vastav jaotus:
