@@ -22,5 +22,5 @@ See on link mei vebelehele
 
 ## Visuaalne ülevaade
 
-Kolme lehe kujutised paigutatakse ühele reale, et anda kiire ülevaade saidi sisust ja ülesehitusest. 
+![veebik pilt](https://github.com/Aksel-SJ/Veebik/blob/main/disain/veebik_pilt.png)
 
