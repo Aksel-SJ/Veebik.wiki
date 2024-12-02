@@ -1,3 +1,3 @@
-- [Veebilehe projekti Wiki](Home)
+- [Home](Veebilehe-projekti-Wiki)
 - [Paigaldamine ja projekti arhitektuur](Paigaldamine-ja-projekti-arhitektuur)
 - [Protsess](Protsess)
